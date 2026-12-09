@@ -915,7 +915,7 @@ function cfw_ui_createPrintView(title, description, doLandscape){
 	let cssLink = printView.document.createElement("link");
 	cssLink.rel = "stylesheet";
 	cssLink.media = "screen, print";
-	cssLink.href = hostURL+"/cfw/jarresource?pkg=com.xresch.cfw.features.core.resources.css&file=bootstrap-theme-bootstrap.css";
+	cssLink.href = hostURL+"/cfw/jarresource?pkg=com.xresch.cfw.features.core.resources.css.themes&file=light-bootstrap.css";
 	printView.document.head.appendChild(cssLink);
 		
 	//--------------------------

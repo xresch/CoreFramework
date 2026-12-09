@@ -128,7 +128,7 @@ function cfw_manual_createPrintView(pageGUID){
 	let cssLink = printView.document.createElement("link");
 	cssLink.rel = "stylesheet";
 	cssLink.media = "screen, print";
-	cssLink.href = CFW_MANUAL_HOST_URL+"/cfw/jarresource?pkg=com.xresch.cfw.features.core.resources.css&file=bootstrap-theme-bootstrap.css";
+	cssLink.href = CFW_MANUAL_HOST_URL+"/cfw/jarresource?pkg=com.xresch.cfw.features.core.resources.css.themes&file=light-bootstrap.css";
 	printView.document.head.appendChild(cssLink);
 		
 	//--------------------------

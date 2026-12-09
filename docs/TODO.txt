@@ -169,6 +169,13 @@ DONE
 ====
 
 ------- current -------
+
+
+
+
+
+
+------- v.11.22.33 -------
 - NEW FEATURE: Spaces! Adding multi-client capabilities to most of the existing Features. All entities that have existed will be found under the space "[DEF] Default"
 - NEW FEATURE: CHARTS ARE NOW ZOOMABLE!
 - NEW FEATURE: You can now add custom Bootstrap 4 themes in the folder ./resources/css/themes
