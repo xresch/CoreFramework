@@ -61,7 +61,9 @@ public class FeatureMail extends CFWAppFeature {
     	// Register Mail Providers
 		CFW.Registry.Mail.addProvider(new CFWMailProviderProperties());
 		CFW.Registry.Mail.addProvider(new CFWMailProviderDatabase());
-		CFW.Registry.Mail.addProvider(new CFWMailProviderMicrosoft());
+		
+		// Untested code
+		//CFW.Registry.Mail.addProvider(new CFWMailProviderMicrosoft());
 		
 	}
 

@@ -7,7 +7,7 @@
 	<groupId>com.xresch</groupId>
 	<artifactId>cfw</artifactId>
 	<packaging>jar</packaging>
-	<version>11.11.11</version>
+	<version>11.22.33</version>
 
 	<name>cfw</name>
 	<description>CoreFramework is a java application boilerplate providing various functionalities like user management, configurations, API and dashboarding out of the box.</description>
@@ -29,8 +29,8 @@
 		<zipFolder>${basedir}/target/${releaseName}</zipFolder>
 		
 		<skipMakeFolder>false</skipMakeFolder>
-		<skipJavadoc>true</skipJavadoc>
-		<skipSigning>true</skipSigning>
+		<skipJavadoc>false</skipJavadoc>
+		<skipSigning>false</skipSigning>
 		<skipTests>true</skipTests>
 		<skipLicense>true</skipLicense>
 	</properties>
@@ -83,7 +83,7 @@
 		<dependency>
 			<groupId>com.xresch</groupId>
 			<artifactId>xrutils</artifactId>
-			<version>1.1.4</version>
+			<version>1.1.5</version>
 		</dependency>
 		
 		<dependency>
