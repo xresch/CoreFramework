@@ -13,6 +13,8 @@ import com.xresch.cfw.db.CFWDB;
 import com.xresch.cfw.features.contextsettings.ContextSettings;
 import com.xresch.cfw.features.contextsettings.FeatureContextSettings;
 import com.xresch.cfw.features.dashboard.Dashboard;
+import com.xresch.cfw.features.spaces.FeatureSpaces;
+import com.xresch.cfw.features.spaces.FeatureSpaces.FeatureSpacesDefaults;
 import com.xresch.cfw.features.usermgmt.CFWSessionData;
 import com.xresch.cfw.features.usermgmt.FeatureUserManagement;
 import com.xresch.cfw.features.usermgmt.Permission;
@@ -216,6 +218,7 @@ public class TestContextSettings extends DBTestMaster {
 		CFW.Context.Request.setSessionData(data);
 		data.setUser(userJustARegularGuy);
 		data.triggerLogin();
+		data.setSpaceID(FeatureSpacesDefaults.DEFAULT.id());
 		
 		CFW.Files.addAllowedPackage(FeatureContextSettings.RESOURCE_PACKAGE);
 

@@ -1695,7 +1695,6 @@ public class CFWField<T> extends CFWHTMLItem implements IValidatable<T> {
 	 * @param array with values
 	 * @return instance for chaining
 	 ******************************************************************************************************/
-	@SuppressWarnings("unchecked")
 	public CFWField<T> addOption(Object valueAndLabel) {		
 		return this.addOption(valueAndLabel, valueAndLabel);
 	}
@@ -1724,6 +1723,7 @@ public class CFWField<T> extends CFWHTMLItem implements IValidatable<T> {
 	 * @param map with value/label pairs
 	 * @return instance for chaining
 	 ******************************************************************************************************/
+	@SuppressWarnings({ "rawtypes", "unchecked" })
 	public CFWField<T> addOptions(HashMap valueLabelPairs) {
 		if(this.valueLabelOptions == null) {
 			this.valueLabelOptions = new LinkedHashMap<Object,Object>();
@@ -1817,6 +1817,7 @@ public class CFWField<T> extends CFWHTMLItem implements IValidatable<T> {
 	 * @param map with value/label pairs
 	 * @return instance for chaining
 	 ******************************************************************************************************/
+	@SuppressWarnings("rawtypes")
 	public CFWField<T> setOptions(HashMap valueLabelPairs) {
 		this.valueLabelOptions = valueLabelPairs;
 		return this;
