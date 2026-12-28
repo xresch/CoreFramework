@@ -19,6 +19,7 @@ import com.xresch.cfw._main.CFW;
 import com.xresch.cfw.datahandling.CFWForm;
 import com.xresch.cfw.features.config.FeatureConfig;
 import com.xresch.cfw.features.mail.CFWMailBuilder;
+import com.xresch.cfw.features.mail.CFWMailProvider;
 import com.xresch.cfw.features.spaces.FeatureSpaces.FeatureSpacesDefaults;
 import com.xresch.cfw.logging.CFWLog;
 import com.xresch.cfw.response.bootstrap.CFWHTMLItemFooter;
@@ -310,10 +311,10 @@ public class CFWSessionData implements Serializable {
 		
 		//-----------------------------------
 		// Check do nothing
+		CFWMailProvider mailProvider = CFW.Registry.Mail.getSelectedProvider();
 		if(! isOTPEnabled
-		|| ! CFW.Registry.Mail.getSelectedProvider().isMailingEnabled()
-		|| user == null
-		|| Strings.isNullOrEmpty( user.email() ) 
+		|| (mailProvider == null || ! mailProvider.isMailingEnabled() )
+		|| ( user == null || Strings.isNullOrEmpty(user.email()) ) 
 		){
 			return false;
 		}
