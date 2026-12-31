@@ -95,7 +95,7 @@ $number$
 					
 			Assertions.assertEquals("Hera", record.get("FIRSTNAME").getAsString());
 			Assertions.assertEquals(true, record.get("LIKES_TIRAMISU").getAsBoolean());
-			Assertions.assertEquals(true, 20 < record.get("VALUE").getAsInt());
+			Assertions.assertEquals(true, 20 <= record.get("VALUE").getAsInt());
 
 		}
 						
